@@ -44,7 +44,8 @@
 
   - All other options stay default
 
-/home/batool/Videos/Screencasts/Screencast from 2024-09-21 13-01-50.mp4
+[![Video Thumbnail](path/to/thumbnail.png)](file:///home/batool/Videos/Screencasts/Screencast%20from%202024-09-21%2013-01-50.mp4)
+
 
 ### Notes:
 - The installation of Sleuth Kit is mentioned in step six of this [Wiki](https://github.com/batooldshilleh/Digital-Forensics-review-Lecture/wiki/Step-6:-Working-with-Images,-Forensics-Container), and usage instructions are provided in step seven [Wiki](https://github.com/batooldshilleh/Digital-Forensics-review-Lecture/wiki/Step-7:-Sleuth-Kit).
