@@ -44,7 +44,7 @@
 
   - All other options stay default
 
-[![Video Thumbnail](path/to/thumbnail.png)](file:///home/batool/Videos/Screencasts/Screencast%20from%202024-09-21%2013-01-50.mp4)
+[Video](https://drive.google.com/file/d/1JdUpTAo5YSLvtLx1iPT2hZ_afQtPLsNS/view?usp=sharing)
 
 
 ### Notes:
