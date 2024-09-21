@@ -40,7 +40,7 @@ Regularly updating and upgrading your system ensures:
 
 1. **Running `sudo apt update && sudo apt upgrade -y`:**
 
-
+![sudo apt upgrade](https://github.com/user-attachments/assets/5ed92a26-9413-47ca-af54-7a8aa26eb9d4)
 
 ### Additional Resources
 
