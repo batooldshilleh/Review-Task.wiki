@@ -65,5 +65,3 @@
 
 ### Notes:
 - Make sure to have the appropriate permissions to access the event logs.
-
-If we encounter any further issues or need additional assistance, we can reach out for help!
