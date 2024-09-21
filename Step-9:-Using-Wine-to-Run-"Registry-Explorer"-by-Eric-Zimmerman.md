@@ -25,4 +25,4 @@
 
 ### Notes:
 - I will make sure I have the required permissions to execute the files.
-- Install [https://github.com/batooldshilleh/Review-Task/wiki/Step12:-Installing-Wine-on-Ubuntu](Wine)
+- Install [Wine](https://github.com/batooldshilleh/Review-Task/wiki/Step12:-Installing-Wine-on-Ubuntu)
