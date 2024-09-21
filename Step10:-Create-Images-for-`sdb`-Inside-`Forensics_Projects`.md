@@ -41,7 +41,10 @@
 1. **Create an Image Using `Ewfacquire`:**
    - Enter case Number Description  Evidnce number and Examiner name  :
 ![Screenshot from 2024-09-21 13-01-24](https://github.com/user-attachments/assets/2bc5575c-0d19-477a-b362-d77586188452)
+
   - All other options stay default
+
 /home/batool/Videos/Screencasts/Screencast from 2024-09-21 13-01-50.mp4
+
 ### Notes:
 - The installation of Sleuth Kit is mentioned in step six of this [Wiki](https://github.com/batooldshilleh/Digital-Forensics-review-Lecture/wiki/Step-6:-Working-with-Images,-Forensics-Container), and usage instructions are provided in step seven [Wiki](https://github.com/batooldshilleh/Digital-Forensics-review-Lecture/wiki/Step-7:-Sleuth-Kit).
