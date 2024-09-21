@@ -42,7 +42,7 @@ cp [options] source destination
 
 ### Screenshots
 
-  ![cd command](https://github.com/user-attachments/assets/eba50f01-f674-44be-a9b3-ab933eaa7a4b)
+  ![cd command](https://github.com/user-attachments/assets/a0bf1e63-ce24-4706-8e1e-2f63d05acbc6)
 
 #### Notes:
 - Let’s make sure to check the permissions of the files we’re copying.
